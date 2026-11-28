@@ -283,9 +283,14 @@ function App() {
                 </div>
                 <div className="grid gap-5 md:grid-cols-[1fr_1fr]">
                   <div className="min-h-[220px] overflow-hidden border border-white/15 bg-[#211e18]">
-                    <iframe title="Map showing Kingston upon Thames" className="map-frame h-[220px] w-full border-0" src={`https://maps.google.com/maps?q=${encodeURIComponent(shop.mapQuery)}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" data-testid="frame-google-map" />
-                    <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-3 text-[9px] uppercase tracking-[.14em] text-[#d8bd84]" data-testid="link-map-fallback">Open map in Google Maps <ArrowUpRight size={12} /></a>
-                  </div>
+            <iframe
+  title="Map showing Kingston upon Thames"
+  className="map-frame h-[220px] w-full border-0"
+  src={`https://maps.google.com/maps?q=${encodeURIComponent(shop.mapQuery)}&output=embed`}
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+  data-testid="frame-google-map"
+/>
                   <form className="border border-white/15 bg-[#211e18] p-5 sm:p-6" onSubmit={submitDemoForm} onChange={() => submitted && setSubmitted(false)} data-testid="form-contact">
                     <p className="eyebrow">Leave a note</p>
                     <p className="mt-2 text-[11px] leading-5 text-[#aaa394]">A simple demo form. Nothing is sent or stored.</p>
@@ -325,5 +330,4 @@ function App() {
 }
 
 export default App;
-Portfolio concept website created by Fatimah.
-This website is an independent redesign and is not affiliated with Kingston Barber.
+
