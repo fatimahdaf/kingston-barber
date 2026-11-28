@@ -290,7 +290,7 @@ function App() {
                   <p className="mt-6 text-[11px] leading-6 text-[#8f887c]">Walk-ins are welcome when we have room. For a guaranteed chair, get in touch before you visit.</p>
                 </div>
                 <div className="grid gap-5 md:grid-cols-[1fr_1fr]">
-                <div className="min-h-[220px] overflow-hidden border border-white/15 bg-[#211e18]">
+              <div className="min-h-[220px] overflow-hidden border border-white/15 bg-[#211e18]">
   <iframe
     title="Map showing Kingston upon Thames"
     className="map-frame h-[220px] w-full border-0"
