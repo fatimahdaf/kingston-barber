@@ -263,7 +263,15 @@ function App() {
                 <p className="eyebrow">05 / Your next visit</p>
                 <h2 className="serif mt-6 text-[clamp(3.5rem,8vw,7rem)] leading-[.94] tracking-[-.045em] text-[#f0e9db]">Come on<br /><em className="text-[#d8bd84]">in.</em></h2>
                 <p className="mt-7 max-w-[390px] text-[14px] leading-7 text-[#aaa394]">We’re right here in Kingston upon Thames. Find us, drop by, and let’s talk about your next cut.</p>
-                <a className="btn-gold mt-8" data-testid="link-map" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`} target="_blank" rel="noreferrer">Open directions <ArrowUpRight size={14} /></a>
+               <a
+  className="btn-gold mt-8"
+  data-testid="link-map"
+  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`}
+  target="_blank"
+  rel="noreferrer"
+>
+  Open directions <ArrowUpRight size={14} />
+</a>
                 <div className="mt-10 space-y-4 border-t border-white/15 pt-6">
                   <p className="eyebrow">Say hello</p>
                   <a href={`tel:${shop.phone}`} className="flex w-fit items-center gap-3 text-[14px] text-[#e8dfcd] hover:text-[#d8bd84]" data-testid="link-contact-phone"><Phone size={15} className="text-[#c7a767]" />{shop.phoneDisplay}</a>
