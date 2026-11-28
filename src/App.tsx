@@ -2,10 +2,10 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Clock3, Instagram, MapPin, Menu, Phone, Scissors, X } from 'lucide-react';
 
 const shop = {
-  name: 'Kingston Cuts',
-  tagline: 'Barbering, considered',
+   name: 'Kingston Barber',
+  tagline: 'Premium Barbering',
   location: 'Kingston upon Thames, Surrey',
-  address: 'Kingston upon Thames, KT1',
+  address: '58 Old London Rd, Kingston upon Thames, KT2 6QA', 
   phone: '+442079460821',
   phoneDisplay: '020 7946 0821',
   mapQuery: 'Kingston upon Thames, Surrey',
@@ -29,7 +29,7 @@ const shop = {
 };
 
 const services = [
-  { name: 'The Kingston Cut', desc: 'A considered cut, finished to suit you.', time: '45 min', price: '£32' },
+  { name: 'The Kingston Barber ', desc: 'A considered cut, finished to suit you.', time: '45 min', price: '£32' },
   { name: 'Cut & Beard', desc: 'A sharp cut, beard shape and hot towel finish.', time: '60 min', price: '£45' },
   { name: 'Beard Sculpt', desc: 'Precision shaping, line-up and a warm towel.', time: '30 min', price: '£24' },
   { name: 'Skin Fade', desc: 'A clean, seamless fade with detail work.', time: '50 min', price: '£36' },
@@ -325,3 +325,5 @@ function App() {
 }
 
 export default App;
+Portfolio concept website created by Fatimah.
+This website is an independent redesign and is not affiliated with Kingston Barber.
