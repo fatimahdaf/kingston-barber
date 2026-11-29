@@ -2,10 +2,10 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Clock3, Instagram, MapPin, Menu, Phone, Scissors, X } from 'lucide-react';
 
 const shop = {
-  name: 'Kingston Cuts',
-  tagline: 'Barbering, considered',
+  name: 'Kingston barber',
+  tagline: 'Premium Barbering',
   location: 'Kingston upon Thames, Surrey',
-  address: 'Kingston upon Thames, KT1',
+  address: '58 Old London Rd, Kingston upon Thames, KT2 6QA',
   phone: '+442079460821',
   phoneDisplay: '020 7946 0821',
   mapQuery: 'Kingston upon Thames, Surrey',
