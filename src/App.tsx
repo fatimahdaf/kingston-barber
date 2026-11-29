@@ -2,10 +2,10 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Clock3, Instagram, MapPin, Menu, Phone, Scissors, X } from 'lucide-react';
 
 const shop = {
-   name: 'Kingston Barber',
-  tagline: 'Premium Barbering',
+  name: 'Kingston Cuts',
+  tagline: 'Barbering, considered',
   location: 'Kingston upon Thames, Surrey',
-  address: '58 Old London Rd, Kingston upon Thames, KT2 6QA', 
+  address: 'Kingston upon Thames, KT1',
   phone: '+442079460821',
   phoneDisplay: '020 7946 0821',
   mapQuery: 'Kingston upon Thames, Surrey',
@@ -29,7 +29,7 @@ const shop = {
 };
 
 const services = [
-  { name: 'The Kingston Barber ', desc: 'A considered cut, finished to suit you.', time: '45 min', price: '£32' },
+  { name: 'The Kingston Cut', desc: 'A considered cut, finished to suit you.', time: '45 min', price: '£32' },
   { name: 'Cut & Beard', desc: 'A sharp cut, beard shape and hot towel finish.', time: '60 min', price: '£45' },
   { name: 'Beard Sculpt', desc: 'Precision shaping, line-up and a warm towel.', time: '30 min', price: '£24' },
   { name: 'Skin Fade', desc: 'A clean, seamless fade with detail work.', time: '50 min', price: '£36' },
@@ -263,15 +263,7 @@ function App() {
                 <p className="eyebrow">05 / Your next visit</p>
                 <h2 className="serif mt-6 text-[clamp(3.5rem,8vw,7rem)] leading-[.94] tracking-[-.045em] text-[#f0e9db]">Come on<br /><em className="text-[#d8bd84]">in.</em></h2>
                 <p className="mt-7 max-w-[390px] text-[14px] leading-7 text-[#aaa394]">We’re right here in Kingston upon Thames. Find us, drop by, and let’s talk about your next cut.</p>
-               <a
-  className="btn-gold mt-8"
-  data-testid="link-map"
-  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`}
-  target="_blank"
-  rel="noreferrer"
->
-  Open directions <ArrowUpRight size={14} />
-</a>
+                <a className="btn-gold mt-8" data-testid="link-map" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`} target="_blank" rel="noreferrer">Open directions <ArrowUpRight size={14} /></a>
                 <div className="mt-10 space-y-4 border-t border-white/15 pt-6">
                   <p className="eyebrow">Say hello</p>
                   <a href={`tel:${shop.phone}`} className="flex w-fit items-center gap-3 text-[14px] text-[#e8dfcd] hover:text-[#d8bd84]" data-testid="link-contact-phone"><Phone size={15} className="text-[#c7a767]" />{shop.phoneDisplay}</a>
@@ -290,33 +282,11 @@ function App() {
                   <p className="mt-6 text-[11px] leading-6 text-[#8f887c]">Walk-ins are welcome when we have room. For a guaranteed chair, get in touch before you visit.</p>
                 </div>
                 <div className="grid gap-5 md:grid-cols-[1fr_1fr]">
-              <div className="min-h-[220px] overflow-hidden border border-white/15 bg-[#211e18]">
-  <iframe
-    title="Map showing Kingston upon Thames"
-    className="map-frame h-[220px] w-full border-0"
-    src={`https://maps.google.com/maps?q=${encodeURIComponent(shop.mapQuery)}&output=embed`}
-    loading="lazy"
-    referrerPolicy="no-referrer-when-downgrade"
-    data-testid="frame-google-map"
-  />
-
-  <a
-    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`}
-    target="_blank"
-    rel="noreferrer"
-    className="inline-flex items-center gap-2 px-4 py-3 text-[9px] uppercase tracking-[.14em] text-[#d8bd84]"
-    data-testid="link-map-fallback"
-  >
-    Open map in Google Maps <ArrowUpRight size={12} />
-  </a>
-</div>
-                   
-                 <form
-  className="border border-white/15 bg-[#211e18] p-5 sm:p-6"
-  onSubmit={submitDemoForm}
-  onChange={() => submitted && setSubmitted(false)}
-  data-testid="form-contact"
->  
+                  <div className="min-h-[220px] overflow-hidden border border-white/15 bg-[#211e18]">
+                    <iframe title="Map showing Kingston upon Thames" className="map-frame h-[220px] w-full border-0" src={`https://maps.google.com/maps?q=${encodeURIComponent(shop.mapQuery)}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" data-testid="frame-google-map" />
+                    <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(shop.mapQuery)}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-3 text-[9px] uppercase tracking-[.14em] text-[#d8bd84]" data-testid="link-map-fallback">Open map in Google Maps <ArrowUpRight size={12} /></a>
+                  </div>
+                  <form className="border border-white/15 bg-[#211e18] p-5 sm:p-6" onSubmit={submitDemoForm} onChange={() => submitted && setSubmitted(false)} data-testid="form-contact">
                     <p className="eyebrow">Leave a note</p>
                     <p className="mt-2 text-[11px] leading-5 text-[#aaa394]">A simple demo form. Nothing is sent or stored.</p>
                     <label htmlFor="visitor-name" className="mt-5 block text-[9px] uppercase tracking-[.16em] text-[#d6cfc1]">Your name</label>
@@ -355,4 +325,3 @@ function App() {
 }
 
 export default App;
-
